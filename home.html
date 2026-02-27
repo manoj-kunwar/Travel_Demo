@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <!-- remixicon link -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <!--css link-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       
+<!--Header section starts-->
+
+<header class="header">
+    <section class="flex">
+        <a href="home.html" class="logo">Travia.</a>
+
+        <nav class="navbar">
+            <a href="home.html">home</a>
+            <a href="about.html">about</a>
+            <a href="tours.html">tours</a>
+            <a href="destinations.html">destinations</a>
+            <a href="contact.html">contact</a>
+        </nav>
+
+        <div id="menu-btn" class="fas fa-bars"></div>
+    </section>
+</header>
+
+<!--header section ends-->
+
+<!--home section starts-->
+<div class="container home">
+    <section class="flex">
+        <form action="" method="post">
+            <h3>search your tour</h3>
+            <p>Where to</p>
+            <input type="text" name="location" required maxlength="50" placeholder="enter tour location" class="box">
+            <p>When to</p>
+            <input type="date" name="date" class="box" required>
+            <p>How Many</p>
+            <input type="number" name="guest" min="1" max="10" maxlength="2" placeholder="enter number of guests" required class="box">
+           
+            <input type="submit" name="search" value="search tour" class="btn">
+        </form>
+    </section>
+</div>
+<!--home section ends-->
+
+<script src="script.js"></script>
+
+</body>
+</html>

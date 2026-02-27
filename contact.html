@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <!-- Remixicon link -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <!-- CSS link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header section starts -->
+    <header class="header">
+        <section class="flex">
+            <a href="home.html" class="logo">Travia.</a>
+
+            <nav class="navbar">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="tours.html">Tours</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div id="menu-btn" class="ri-menu-line"></div>
+        </section>
+    </header>
+    <!-- Header section ends -->
+
+    <!-- Contact section starts -->
+    <div class="container contact">
+        <h1 class="heading">Contact Us</h1>
+        <section>
+            <div class="row">
+                <iframe class="map"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56516.317136166486!2d85.28493313206809!3d27.708954252240666!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb198a307baabf%3A0xb5137c1bf18db1ea!2sKathmandu%2044600%2C%20Nepal!5e0!3m2!1sen!2sin!4v1740793866830!5m2!1sen!2sin"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                <form method="post">
+                    <h3>Get in Touch</h3>
+                    <input type="text" name="name" required maxlength="50" placeholder="Enter your name" class="box">
+                    <input type="email" name="email" required maxlength="50" placeholder="Enter your email" class="box">
+                    <input type="tel" name="number" required pattern="[0-9]{10}" placeholder="Enter your number"
+                        class="box">
+                    <textarea name="message" class="box" required maxlength="1000" cols="30" rows="10"
+                        placeholder="Enter your message"></textarea>
+                    <button type="submit" name="send" class="btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="grid">
+                <div class="box">
+                    <i class="ri-phone-line"></i>
+                    <h3>Phone Number</h3>
+                    <a href="tel:+1234567890">+1234567890</a>
+                    <a href="tel:+1112223333">+111-222-3333</a>
+                </div>
+                <div class="box">
+                    <i class="ri-mail-line"></i>
+                    <h3>Email Address</h3>
+                    <a href="mailto:travia44@gmail.com">travia44@gmail.com</a>
+                    <a href="mailto:travia23@gmail.com">travia23@gmail.com</a>
+                </div>
+                <div class="box">
+                    <i class="ri-map-pin-line"></i>
+                    <h3>Office Address</h3>
+                    <a href="#">Flat No. 01, A-1, Kalanki, Kathmandu, Nepal</a>
+                </div>
+                <div class="box">
+                    <i class="ri-facebook-fill"></i>
+                    <h3>Facebook</h3>
+                    <a href="#">Travia</a>
+                </div>
+                <div class="box">
+                    <i class="ri-instagram-fill"></i>
+                    <h3>Instagram</h3>
+                    <a href="#">Travia</a>
+                </div>
+                <div class="box">
+                    <i class="ri-youtube-fill"></i>
+                    <h3>YouTube</h3>
+                    <a href="#">Travia</a>
+                </div>
+            </div>
+        </section>
+    </div>
+    <!-- Contact section ends -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
